@@ -18,11 +18,11 @@ editions:
 - short: B
 assets:
   parts:
-  - {seq: 0, filename: KR6v0431_000.yaml, hash: 'sha256:a51c36314f2e122422c4a9920a7c62ab3135e8175af8d348f5fae9ab7105aa63'}
+  - {seq: 0, filename: KR6v0431_000.yaml, hash: 'sha256:7d353f9021f427736e88d1758a7b95ce3c8a3fdb73261cd7c31f27d66866d087'}
   - {seq: 1, filename: KR6v0431_001.yaml, hash: 'sha256:e8617f1c1a8eb1ad1cbc279ee3e0ec4e6b76c03ffdb2004033b8fc3cba5791ed'}
   - {seq: 2, filename: KR6v0431_002.yaml, hash: 'sha256:77470a8c15ac3548e81abc623757014da30077dca5a7491a1cbb0f314bfcf0d8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0431_000.markers.yaml, hash: 'sha256:4613c87ecb2e1797bc24e4353cb6f028b8b294c88ff27f501ec9d0bef10f6aed'}
+  - {seq: 0, role: markers, filename: assets/KR6v0431_000.markers.yaml, hash: 'sha256:80625d631dc51e69ee75c4dce407e95e35ca8bb7e44375569a231d6ccd616b20'}
   - {seq: 1, role: markers, filename: assets/KR6v0431_001.markers.yaml, hash: 'sha256:ce0c1d6e0927016ccf6f410fe747d8b3630727cd40052a4ad9d29aedf0c9bc81'}
   - {seq: 2, role: markers, filename: assets/KR6v0431_002.markers.yaml, hash: 'sha256:48ae73bbdaacc4da106f8033419accce149e3ee8083a01709e4a4689697f5170'}
 table_of_contents:
@@ -30,7 +30,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0431_B_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 凡例
@@ -40,7 +40,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0431_B_000-mulu-2
     span:
-    - front
+    - body
     - 314
     - 314
   label: 原書目次
@@ -5536,7 +5536,7 @@ table_of_contents:
   label: 卷末附記
   type: mulu
   level: 1
-hash: sha256:83ed57286540b7c1edbd78678920d6eae2252915d97998aeda03f2bb4a94a4a3
+hash: sha256:06e88179e95844337ddf3a6d5d05ecfa4ffa1003fbcbb04de69a957dcedb067b
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
